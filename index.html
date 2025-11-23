@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - Mycelium Go</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1A3A2E;
+            border-bottom: 3px solid #00FF66;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1A3A2E;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #2D5043;
+            margin-top: 20px;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        .contact {
+            background-color: #f0f8f5;
+            padding: 15px;
+            border-left: 4px solid #00FF66;
+            margin-top: 30px;
+        }
+        a {
+            color: #1A3A2E;
+            text-decoration: none;
+            border-bottom: 1px solid #00FF66;
+        }
+        a:hover {
+            color: #00FF66;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Politique de Confidentialité</h1>
+        <p class="last-updated"><strong>Dernière mise à jour :</strong> 23 novembre 2025</p>
+
+        <p>
+            Mycelium Go s'engage à protéger votre vie privée.
+            Cette politique de confidentialité explique comment nous collectons, utilisons, stockons et
+            protégeons vos informations personnelles lorsque vous utilisez notre application mobile.
+        </p>
+
+        <h2>1. Informations que nous collectons</h2>
+
+        <h3>1.1 Informations de compte</h3>
+        <ul>
+            <li><strong>Adresse e-mail :</strong> Utilisée pour créer et gérer votre compte</li>
+            <li><strong>Mot de passe :</strong> Stocké de manière sécurisée et chiffré via Firebase Authentication</li>
+        </ul>
+
+        <h3>1.2 Données de cueillette</h3>
+        <ul>
+            <li><strong>Nom de la cueillette :</strong> Description de vos trouvailles</li>
+            <li><strong>Type de champignon :</strong> Classification de vos observations</li>
+            <li><strong>Notes personnelles :</strong> Vos commentaires et observations</li>
+            <li><strong>Date et heure :</strong> Moment de la cueillette</li>
+            <li><strong>Localisation GPS :</strong> Coordonnées géographiques (uniquement si vous l'autorisez)</li>
+            <li><strong>Photos :</strong> Images que vous prenez ou téléchargez</li>
+        </ul>
+
+        <h3>1.3 Données techniques</h3>
+        <ul>
+            <li>Informations sur votre appareil (modèle, système d'exploitation)</li>
+            <li>Logs d'erreurs et diagnostics pour améliorer l'application</li>
+        </ul>
+
+        <h2>2. Comment nous utilisons vos informations</h2>
+
+        <p>Nous utilisons vos informations pour :</p>
+        <ul>
+            <li>Créer et gérer votre compte utilisateur</li>
+            <li>Stocker et afficher vos données de cueillette</li>
+            <li>Fournir les fonctionnalités de l'application (carte, historique, détails)</li>
+            <li>Améliorer et optimiser l'application</li>
+            <li>Assurer la sécurité et prévenir les abus</li>
+        </ul>
+
+        <h2>3. Stockage et sécurité des données</h2>
+
+        <h3>3.1 Infrastructure</h3>
+        <p>
+            Toutes vos données sont stockées de manière sécurisée sur les serveurs Firebase (Google Cloud Platform),
+            qui respectent les normes de sécurité les plus strictes.
+        </p>
+
+        <h3>3.2 Mesures de sécurité</h3>
+        <ul>
+            <li>Chiffrement des mots de passe via Firebase Authentication</li>
+            <li>Connexions sécurisées HTTPS</li>
+            <li>Règles de sécurité Firestore limitant l'accès aux données de chaque utilisateur</li>
+            <li>Les utilisateurs ne peuvent accéder qu'à leurs propres données</li>
+        </ul>
+
+        <h2>4. Partage des données</h2>
+
+        <p><strong>Nous ne vendons, ne louons et ne partageons jamais vos données personnelles avec des tiers.</strong></p>
+
+        <p>Vos données peuvent être partagées uniquement dans les cas suivants :</p>
+        <ul>
+            <li><strong>Firebase/Google :</strong> Pour l'hébergement et l'infrastructure backend</li>
+            <li><strong>Obligations légales :</strong> Si requis par la loi ou une autorité compétente</li>
+        </ul>
+
+        <h2>5. Données de localisation</h2>
+
+        <p>
+            L'application demande votre autorisation pour accéder à votre localisation GPS.
+            Cette autorisation est utilisée uniquement pour :
+        </p>
+        <ul>
+            <li>Enregistrer les coordonnées de vos cueillettes (si vous le souhaitez)</li>
+            <li>Afficher vos cueillettes sur une carte</li>
+        </ul>
+
+        <p>
+            Vous pouvez refuser l'accès à la localisation à tout moment dans les paramètres de votre appareil.
+            L'application restera fonctionnelle, mais la carte et les coordonnées GPS ne seront pas disponibles.
+        </p>
+
+        <h2>6. Photos et stockage</h2>
+
+        <p>
+            Les photos que vous prenez ou téléchargez sont stockées dans Firebase Storage et
+            associées à votre compte. Vous pouvez supprimer vos photos à tout moment en supprimant
+            la cueillette correspondante.
+        </p>
+
+        <h2>7. Vos droits</h2>
+
+        <p>Conformément au RGPD (Règlement Général sur la Protection des Données), vous avez le droit de :</p>
+        <ul>
+            <li><strong>Accéder</strong> à vos données personnelles</li>
+            <li><strong>Modifier</strong> vos informations</li>
+            <li><strong>Supprimer</strong> votre compte et toutes vos données</li>
+            <li><strong>Exporter</strong> vos données</li>
+            <li><strong>Retirer votre consentement</strong> à tout moment</li>
+        </ul>
+
+        <h2>8. Suppression de compte</h2>
+
+        <p>
+            Vous pouvez supprimer votre compte à tout moment. Cela entraînera la suppression définitive de :
+        </p>
+        <ul>
+            <li>Votre compte utilisateur</li>
+            <li>Toutes vos données de cueillette</li>
+            <li>Toutes vos photos stockées</li>
+        </ul>
+
+        <h2>9. Données des mineurs</h2>
+
+        <p>
+            Notre application n'est pas destinée aux enfants de moins de 13 ans.
+            Nous ne collectons pas sciemment de données personnelles d'enfants de moins de 13 ans.
+        </p>
+
+        <h2>10. Modifications de cette politique</h2>
+
+        <p>
+            Nous nous réservons le droit de modifier cette politique de confidentialité à tout moment.
+            Les modifications seront publiées sur cette page avec une date de "dernière mise à jour" actualisée.
+            Nous vous encourageons à consulter régulièrement cette page.
+        </p>
+
+        <h2>11. Services tiers</h2>
+
+        <p>L'application utilise les services suivants :</p>
+        <ul>
+            <li><strong>Firebase Authentication :</strong> Gestion des comptes utilisateurs</li>
+            <li><strong>Cloud Firestore :</strong> Base de données</li>
+            <li><strong>Firebase Storage :</strong> Stockage des images</li>
+            <li><strong>OpenStreetMap :</strong> Affichage de la carte (pas de collecte de données)</li>
+        </ul>
+
+        <p>
+            Ces services peuvent collecter des données selon leurs propres politiques de confidentialité :
+        </p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Politique de confidentialité Google/Firebase</a></li>
+            <li><a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">Politique de confidentialité OpenStreetMap</a></li>
+        </ul>
+
+        <h2>12. Conservation des données</h2>
+
+        <p>
+            Nous conservons vos données aussi longtemps que votre compte est actif.
+            Si vous supprimez votre compte, toutes vos données seront supprimées de manière définitive
+            dans un délai de 30 jours.
+        </p>
+
+        <div class="contact">
+            <h2>13. Contact</h2>
+            <p>
+                Pour toute question concernant cette politique de confidentialité ou pour exercer vos droits,
+                vous pouvez nous contacter à :
+            </p>
+            <p>
+                <strong>Email :</strong> <a href="mailto:gary.turin.app@gmail.com">gary.turin.app@gmail.com</a>
+            </p>
+        </div>
+
+        <hr style="margin-top: 40px; border: none; border-top: 1px solid #ddd;">
+
+        <p style="text-align: center; color: #666; font-size: 14px; margin-top: 20px;">
+            © 2025 Mycelium Go. Tous droits réservés.
+        </p>
+    </div>
+</body>
+</html>
